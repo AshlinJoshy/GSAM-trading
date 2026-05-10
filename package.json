@@ -1,0 +1,23 @@
+{
+  "name": "gsam-trading",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Listens to a WhatsApp group, extracts stock calls with Claude, alerts on Telegram, paper-trades on Alpaca.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@alpacahq/alpaca-trade-api": "^3.0.1",
+    "better-sqlite3": "^11.3.0",
+    "dotenv": "^16.4.5",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.26.0"
+  }
+}
